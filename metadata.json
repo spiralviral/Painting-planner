@@ -1,0 +1,6 @@
+{
+  "name": "Paint Planner",
+  "description": "Browser-only paint planning studio for painters: calibrate your own acrylic swatches, reduce photos into deterministic OKLab flat colour areas, match mixes of up to 3 owned paints with spectral.js, and highlight every numbered region.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
